@@ -1,1 +1,1 @@
-Welcome to the FieldStation42 wiki!
+Welcome to the FieldStation42 wiki
